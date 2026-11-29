@@ -1,5 +1,7 @@
 # Homebrew on Intel macOS（2026 版）
 
+[English](Homebrew-on-Intel-en) ｜ 中文
+
 [← 返回首页](Home-zh) ｜ 适用：macOS 14–15 的 Intel Mac，在 15.8.3 实机验证
 
 

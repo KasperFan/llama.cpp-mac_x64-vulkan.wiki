@@ -53,9 +53,9 @@ GitHub's `macos-15-intel` runners are retired in **August 2027**
 macOS x64 Vulkan builds still need real Intel hardware. The builds therefore run on a
 self-hosted Mac Pro 2019.
 
-Related documentation (currently in Chinese):
+Related documentation:
 
-- **Installing Homebrew on an Intel Mac**: [build environment setup](Homebrew-on-Intel)
+- **Installing Homebrew on an Intel Mac**: [build environment setup](Homebrew-on-Intel-en)
 - Daily build: [build.yml](https://github.com/KasperFan/llama.cpp-mac_x64-vulkan/blob/main/.github/workflows/build.yml)
 - Multiarch build: [build-multiarch.yml](https://github.com/KasperFan/llama.cpp-mac_x64-vulkan/blob/main/.github/workflows/build-multiarch.yml)
 
