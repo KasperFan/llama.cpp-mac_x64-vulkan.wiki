@@ -1,5 +1,7 @@
 # llama.cpp macOS x64 Vulkan 构建
 
+[English](Home-en) ｜ 中文
+
 为 **Intel Mac** 构建的 llama.cpp，启用 **Vulkan（MoltenVK）** 后端，每天跟随上游最新 tag 自动构建。
 
 - 📦 **下载**：[Releases](https://github.com/KasperFan/llama.cpp-mac_x64-vulkan/releases)
