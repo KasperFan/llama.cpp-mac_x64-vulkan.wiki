@@ -6,7 +6,7 @@ llama.cpp builds for **Intel Macs** with the **Vulkan (MoltenVK)** backend enabl
 rebuilt automatically every day from the latest upstream tag.
 
 - 📦 **Download**: [Releases](https://github.com/KasperFan/llama.cpp-mac_x64-vulkan/releases)
-- 📖 **Readme**: [English](https://github.com/KasperFan/llama.cpp-mac_x64-vulkan/blob/main/readme.md) | [中文](https://github.com/KasperFan/llama.cpp-mac_x64-vulkan/blob/main/readme.zh-CN.md)
+- 📖 **Readme**: [readme.md](https://github.com/KasperFan/llama.cpp-mac_x64-vulkan/blob/main/readme.md)
 - 💻 **Source and CI**: [KasperFan/llama.cpp-mac_x64-vulkan](https://github.com/KasperFan/llama.cpp-mac_x64-vulkan)
 
 ## Which artifact?
